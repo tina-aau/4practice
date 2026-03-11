@@ -1,31 +1,204 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8">
-	<title> (update this for full credit)Website Template</title>
-	<link rel="stylesheet" href="assets/css/styles.css">
-	<!--Midterm Exam (10 points) -- Each of the following steps is worth one point as you build an online resume:
-  1. Add a title tag to name the page with your name, ie. Ken Starzer Resume
-  2. Add a first-level heading to the page with your name
-  3. Add a paragraph tag beneath the first heading and write two sentences about yourself. 
-  4. Add a second-level heading to the page to create the Education section
-  5. Add a bulleted or numbered list in that section with the names of schools you have attended after high school. Then repeat steps 4 and 5 for other sections, such as Employment, Skills (to list software skills, etc.), Awards or Clubs (if those apply), or anything else you want to add.
-  6. Add links to the page where appropriate (you need to have at least one link). If you want to make a link to email you, the href should point to "mailto:youremailaddress@utdallas.edu"
-  7. Choose two Google Web Fonts and link to them in your page--one for your display text (title of your page or headings) and one for body copy
-  8. Create styles to change the font-face (use the Google Web Font) and color of your headings, and create other typographic treatments
-  9. Add the necessary links from getbootstrap.com to use the Bootstrap framework and add the following wrapper to your page starting just beneath the body tag (and closing just before the close body tag):
-        <div class="container">
-          Add resume content here
-        </div>
-  10. Stage and commit your changes; then make sure your repo is hosting live Github pages. You will submit your live .io page and the link to your repo.
-  11. Bonus point: Add an image of yourself or of one of your artworks to the page
-  12. Second bonus point: Create your resume as a two-column grid, centered in the page (for people really diving into Bootstrap already)
+  <meta charset="utf-8">
 
-    When you are finished, submit the two links (link to your github.io live page and link to your Github repo) on eLearning
-    -->
+  <!-- 1. Title tag with name -->
+  <title>Tina Au Resume</title>
+
+  <!-- 7. TWO Google Web Fonts: Italianno (headings) + Lato (body copy) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- 9. Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous">
+
+  <style>
+    /* ── 8. Font-face & color for headings ── */
+    h1, h2 {
+      font-family: 'Italianno', cursive;   /* Google Web Font #1 – display/headings */
+      color: #5a3e2b;
+    }
+
+    h1 {
+      font-size: 3.8rem;
+      letter-spacing: 0.04em;
+      text-align: center;
+      background-color: #C0BBB5;
+      padding: 0.4rem 0;
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 2rem;
+      border-bottom: 2px solid #C0BBB5;
+      padding-bottom: 0.2rem;
+      margin-top: 1.4rem;
+      margin-bottom: 0.7rem;
+    }
+
+    /* ── 8. Body copy uses second Google Web Font ── */
+    body {
+      font-family: 'Lato', sans-serif;     /* Google Web Font #2 – body copy */
+      font-weight: 300;
+      background-color: #f0ede8;
+      color: #2c2c2c;
+    }
+
+    .contact-bar {
+      text-align: center;
+      padding: 0.5rem 0 0.8rem;
+      font-size: 0.95rem;
+      color: #6b5c50;
+    }
+    .contact-bar a {
+      color: #5a3e2b;
+      text-decoration: none;
+      font-weight: 400;
+    }
+    .contact-bar a:hover { text-decoration: underline; }
+
+    p.intro {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: #3a3a3a;
+    }
+
+    .section-card {
+      background: #faf8f5;
+      border-radius: 6px;
+      padding: 1rem 1.4rem 1.2rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+    }
+
+    ul { padding-left: 1.3rem; }
+    li { margin-bottom: 0.25rem; font-size: 0.97rem; }
+
+    img.profile-img {
+      max-width: 170px;
+      border-radius: 6px;
+      border: 3px solid #C0BBB5;
+      display: block;
+      margin: 0 auto 1.2rem;
+    }
+  </style>
 </head>
+
 <body>
 
-	
+  <!-- 9. Bootstrap container wrapping all resume content -->
+  <div class="container">
+
+    <!-- 2. First-level heading with name -->
+    <h1>Tina Au</h1>
+
+    <!-- 6. Contact links – mailto: for email -->
+    <div class="contact-bar">
+      <a href="mailto:tina.au@utdallas.edu">tina.au@utdallas.edu</a>
+      &nbsp;|&nbsp;
+      <a href="https://www.linkedin.com/in/tineau" target="_blank">LinkedIn</a>
+      &nbsp;|&nbsp;
+      Dallas, TX
+    </div>
+
+    <!-- 3. Paragraph with two sentences -->
+    <p class="intro">
+      I'm Tina, a student at the University of Texas at Dallas majoring in UX Design.
+      I am passionate about creating meaningful, user-centered experiences that connect
+      design, emotion, and technology, with experience in digital design, concept
+      development, and presenting creative work to public audiences.
+    </p>
+
+    <hr style="border-color:#C0BBB5; margin-bottom:1.4rem;">
+
+    <!-- 12. Bonus – two-column Bootstrap grid -->
+    <div class="row">
+
+      <!-- LEFT COLUMN -->
+      <div class="col-md-6">
+
+        <!-- 4 & 5. Education -->
+        <div class="section-card">
+          <h2>Education</h2>
+          <ul>
+            <li>Austin Community College</li>
+            <li>University of Texas at Dallas — B.S. UX Design <em>(in progress)</em></li>
+          </ul>
+        </div>
+
+        <!-- 4 & 5. Employment -->
+        <div class="section-card">
+          <h2>Employment</h2>
+          <ul>
+            <li>H-E-B</li>
+            <li>Whole Foods Market</li>
+          </ul>
+        </div>
+
+        <!-- 4 & 5. Awards -->
+        <div class="section-card">
+          <h2>Awards &amp; Activities</h2>
+          <ul>
+            <li>Dean's List — Austin Community College</li>
+            <li>UTD Design Club — Member</li>
+            <li><a href="https://www.aiga.org/" target="_blank">AIGA Student Member</a></li>
+          </ul>
+        </div>
+
+      </div><!-- /left col -->
+
+      <!-- RIGHT COLUMN -->
+      <div class="col-md-6">
+
+        <!-- 11. Bonus – photo -->
+        <img src="IMG_0185.jpeg" alt="Tina Au" class="profile-img img-fluid">
+
+        <!-- 4 & 5. Design Skills -->
+        <div class="section-card">
+          <h2>Design Skills</h2>
+          <ul>
+            <li>UX Research</li>
+            <li>Visual Storytelling</li>
+            <li>Concept Development</li>
+            <li>Typography &amp; Layout</li>
+          </ul>
+        </div>
+
+        <!-- 4 & 5. Tools -->
+        <div class="section-card">
+          <h2>Tools</h2>
+          <ul>
+            <li>Figma</li>
+            <li>Adobe Illustrator</li>
+            <li>Adobe Photoshop</li>
+            <li>Procreate</li>
+          </ul>
+        </div>
+
+        <!-- 4 & 5. Soft Skills -->
+        <div class="section-card">
+          <h2>Soft Skills</h2>
+          <ul>
+            <li>Creative Thinking</li>
+            <li>Problem Solving</li>
+            <li>Collaboration</li>
+          </ul>
+        </div>
+
+      </div><!-- /right col -->
+
+    </div><!-- /row -->
+
+  </div><!-- /container -->
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+          crossorigin="anonymous"></script>
 </body>
 </html>
